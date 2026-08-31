@@ -17,7 +17,8 @@ it is kept. It describes the app as it actually behaves.
   and **only while that meetup is running**.
 - Sharing stops automatically when the meetup ends. There is no always-on
   tracking.
-- Location history is deleted automatically after 7 days.
+- Your meetup history, including the route you took, is **kept until you delete
+  your account**. We do not delete it on a schedule.
 - We do not sell your data, we do not use it for advertising, and we do not
   track you across other apps or websites.
 
@@ -62,9 +63,14 @@ recorded on the server.
 
 | Data | Retention |
 |---|---|
-| Location points | Deleted 7 days after the meetup ends; in all cases within 14 days of being recorded. Deletion runs automatically as a scheduled job. |
-| Meetup records, chat, tab history | Kept while your account exists, so your history works. |
+| Location points | Kept for as long as your account exists, so past meetups stay replayable. There is no automatic expiry. |
+| Meetup records, chat, tab history | Kept while your account exists. |
 | Account | Until you delete it. |
+
+We are telling you this plainly because it is the most sensitive choice in this
+policy. Your location history is a record of where you have been, and we keep
+it. If that is not acceptable to you, delete your account — that deletes the
+history with it, and it is the only control that does.
 
 ## Deleting your account
 
@@ -75,15 +81,16 @@ location history and tab records.
 
 ## Where your data is stored
 
-On servers in **Singapore**, operated by Supabase (Amazon Web Services,
-ap-southeast-1). If you use the app from outside Singapore, your data is
-transferred there.
+On servers in the **United States** — Supabase running on Amazon Web Services in
+Northern Virginia (`us-east-1`). If you use the app from outside the United
+States, including from the UK, the EU or Singapore, your personal data is
+transferred to and stored in the United States.
 
 ## Processors we use
 
 | Processor | Purpose |
 |---|---|
-| Supabase (AWS Singapore) | Database, authentication, realtime updates |
+| Supabase (AWS, United States) | Database, authentication, realtime updates |
 | Apple | Sign in with Apple, in-app purchase, crash reports via TestFlight/App Store |
 | LiveKit | Voice chat transport, once voice chat is enabled in the app. Audio is carried live and is never recorded or stored. |
 | OpenFreeMap | Map imagery. Map tile requests do not carry your account identity. |
@@ -98,10 +105,17 @@ personal information, contact us and we will delete it.
 
 Depending on where you live you may have the right to access, correct, export
 or delete your personal data, and to object to certain processing. Email
-**sharveenkumar@gmail.com** and we will respond within 30 days. Under
-Singapore's Personal Data Protection Act, you may also withdraw consent for our
-collection and use of your data; note that the app cannot function without
-location sharing during a meetup.
+**sharveenkumar@gmail.com** and we will respond within 30 days.
+
+If you are in California, you may request access to or deletion of your personal
+information and are entitled not to be discriminated against for exercising
+those rights. We do not sell or share personal information as those terms are
+defined by the CCPA.
+
+If you are in the UK, the EU or Singapore, note that your data is stored in the
+United States and that we retain location history indefinitely rather than on a
+schedule. You can withdraw consent at any time by deleting your account; the app
+cannot function without location sharing during a meetup.
 
 ## Changes
 
