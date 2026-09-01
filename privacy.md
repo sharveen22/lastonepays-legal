@@ -29,6 +29,10 @@ it is kept. It describes the app as it actually behaves.
 display name are how friends recognise you, and they are visible to people you
 share a meetup or group with.
 
+**Your password.** Accounts are protected by a password you choose. We never
+see it in plain text — it is hashed by our authentication provider (Supabase)
+using industry-standard algorithms, and no one at Last One Pays can read it.
+
 **Your phone number.** This is the one piece of data we handle with extra care,
 so here is exactly what happens to it:
 
