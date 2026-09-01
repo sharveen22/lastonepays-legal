@@ -5,7 +5,7 @@ title: Privacy Policy
 
 # Privacy Policy — Last One Pays
 
-**Last updated: 31 August 2026**
+**Last updated: 1 September 2026**
 
 Last One Pays is operated by **Catalyst Growth SG Pte. Ltd.** (Singapore).
 This policy describes what the app collects, why, who can see it, and how long
@@ -24,9 +24,25 @@ it is kept. It describes the app as it actually behaves.
 
 ## What we collect
 
-**Account.** If you sign in with Apple, we receive a stable identifier for you
-and, if you choose to share it, your name and email address. Apple's Hide My
-Email is supported; if you use it we never see your real address.
+**Account.** When you set up a profile you choose a display name, a unique
+@handle and a mascot, and you may add your phone number. Your handle and
+display name are how friends recognise you, and they are visible to people you
+share a meetup or group with.
+
+**Your phone number.** This is the one piece of data we handle with extra care,
+so here is exactly what happens to it:
+
+- It is stored so that friends who already have your number can find you.
+- **It is never shown to another user.** Not in search, not in a group, not in
+  a meetup. No screen in the app displays anyone else's number.
+- Alongside it we store a one-way scrambled version (a SHA-256 hash). Contact
+  matching uses only the hash — see *Finding friends* below.
+- Giving us your number is optional. The app works without it; you simply
+  won't be discoverable that way.
+
+We do not currently verify phone numbers by SMS, which means a number in a
+profile is claimed rather than proven. We will add verification before the app
+leaves testing.
 
 **Location.** While a meetup is live, the app sends your position to our server
 so the other people in that meetup can see how far away everyone is and who
@@ -44,6 +60,28 @@ entitled to the feature.
 
 **Diagnostics.** Crash reports and basic technical diagnostics, so we can fix
 crashes. These are not used to build a profile of you.
+
+## Finding friends
+
+Two ways, and neither one hands your address book to us.
+
+**By handle.** You type someone's @handle and we return their display name,
+handle and mascot — nothing else.
+
+**From your contacts.** If you tap "check my contacts", the app reads the phone
+numbers on your device, scrambles each one on the phone with a one-way hash,
+and sends only those hashes. We compare them against the hashes of numbers our
+users have given us, and return the handful that match.
+
+What this means in practice:
+
+- Your contacts are never uploaded. We receive scrambled values we cannot
+  reverse into phone numbers.
+- We do not store the hashes you send. They are used to answer the one question
+  and then discarded.
+- You learn only about people whose numbers you already had.
+- Contacts access is optional and asked for only when you tap that button. You
+  can say no and still use every part of the app.
 
 ## Who can see your location
 
@@ -65,7 +103,7 @@ recorded on the server.
 |---|---|
 | Location points | Kept for as long as your account exists, so past meetups stay replayable. There is no automatic expiry. |
 | Meetup records, chat, tab history | Kept while your account exists. |
-| Account | Until you delete it. |
+| Account, handle, phone number | Until you delete your account. |
 
 We are telling you this plainly because it is the most sensitive choice in this
 policy. Your location history is a record of where you have been, and we keep
@@ -75,9 +113,10 @@ history with it, and it is the only control that does.
 ## Deleting your account
 
 You can ask us to delete your account and everything associated with it by
-emailing **sharveenkumar@gmail.com** from the address on the account. We will
-delete it within 30 days. Deleting your account deletes your meetups, messages,
-location history and tab records.
+emailing **sharveenkumar@gmail.com**. We will delete it within 30 days.
+Deleting your account deletes your profile, handle, phone number, meetups,
+messages, location history and tab records. Your handle is released and becomes
+available to someone else.
 
 ## Where your data is stored
 
@@ -91,7 +130,7 @@ transferred to and stored in the United States.
 | Processor | Purpose |
 |---|---|
 | Supabase (AWS, United States) | Database, authentication, realtime updates |
-| Apple | Sign in with Apple, in-app purchase, crash reports via TestFlight/App Store |
+| Apple | In-app purchase, crash reports via TestFlight/App Store |
 | LiveKit | Voice chat transport, once voice chat is enabled in the app. Audio is carried live and is never recorded or stored. |
 | OpenFreeMap | Map imagery. Map tile requests do not carry your account identity. |
 
